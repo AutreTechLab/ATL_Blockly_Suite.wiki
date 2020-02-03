@@ -9,3 +9,10 @@
 2. messages: update EN (en.js) and add FR (fr.js)
 
 
+
+Create Block in cozmo-blockly/js/blockly/blocks.js
+Add block to editor: cozmo-blockly/index.html
+Define Python code in cozmo-blockly/js/blockly/python_generator.js
+
+
+
