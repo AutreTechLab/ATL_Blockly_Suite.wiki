@@ -15,7 +15,7 @@
   * `git branch `
   * `git branch --list`
 * Creating a new branch in local repository
-  * `git push -u <remote> <branch-name>`
+  * `git branch <branch-name>`
 * Creating the branch in the global repository
   * `git push -u <remote> <branch-name>`
 * Git checkout (switching from one branch to another)
